@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Irrigation Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="dashboard">
+    <h2>Irrigation Dashboard</h2>
+
+    <p>🌱 <strong>Crop Name:</strong> {{ results.crop_name }}</p>
+    <p>📐 <strong>Land Area:</strong> {{ results.land_area }} {{ results.unit }}</p>
+    <p>🖥️ <strong>Port:</strong> {{ results.port }}</p>
+    <p>🌡️ <strong>Avg. Soil Moisture:</strong> {{ "%.2f"|format(results.avg_moisture) }}</p>
+    <p>🌱 <strong>Ideal Moisture Needed:</strong> {{ results.ideal_moisture }}</p>
+    <p>💧 <strong>Watering Requirement:</strong> {{ results.watering_req }}</p>
+    <p>🚰 <strong>Estimated Water Needed:</strong> {{ results.water_needed }} liters</p>
+    <p>🌦️ <strong>Weather in {{ results.location }}:</strong> {{ results.temp_c }} °C, {{ results.humidity }} % RH</p>
+    <p>🌧️ <strong>Will Rain Soon:</strong> {{ results.will_rain }}</p>
+
+    <h2>🚿 Irrigation Decision: <span>{{ results.irrigate_now }}</span></h2>
+
+    <a href="{{ url_for('index') }}" class="button-link">← Back to Setup</a>
+  </div>
+
+  <style>
+    .button-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #2a7f62;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    .button-link:hover {
+      background-color: #25684f;
+    }
+  </style>
+</body>
+</html>

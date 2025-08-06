@@ -1,0 +1,71 @@
+/* Background image for entire body */
+body {
+  font-family: Arial, sans-serif;
+  background: url('soil.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* To add a subtle translucent white overlay on containers for readability */
+.form-container, .dashboard {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9); /* semi-transparent white */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #2a7f62;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 10px;
+  background-color: #2a7f62;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #25684f;
+}
+
+a {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #2a7f62;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
